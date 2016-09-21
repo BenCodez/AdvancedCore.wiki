@@ -1,0 +1,1 @@
+[Rewards](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files)
