@@ -1,6 +1,4 @@
-![](http://i.imgur.com/hKOAj4Z.png)
-
-Reward files is how player gets reward. They can be given on voting, or via Rewards.yml (First vote, all sites, Number of votes)
+Breakdown of reward files.
 
 Requirements to give reward possiblities:
 - Permission
@@ -21,7 +19,7 @@ Possible Rewards/Effects that can be defined:
 
 Advanced:
 - Randomly pick a reward file to give on chance, Also option if chance is unlucky give fallback reward
-- Delay when to run reward file (useful for giving players perk on vote, then removing x hours later)
+- Delay when to run reward file (useful for giving players permission, then removing x hours later)
 - Run reward file at specific time
 
 See [ExampleReward](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleReward.yml) for examples on the above! 
