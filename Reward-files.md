@@ -1,9 +1,10 @@
-Breakdown of reward files.
+Breakdown of reward files. Please not in the actual reward file you can simply delete the lines of stuff you don't want, so just have the actual rewards you want (E.g. Just one line stating the money to give and that's it)
 
-Requirements to give reward possiblities:
+Requirements to give reward possibilities:
 - Permission
 - World
 - Chance
+- Online/Offline
 
 Possible Rewards/Effects that can be defined:
 - Items (with random item amounts possible)
@@ -11,7 +12,7 @@ Possible Rewards/Effects that can be defined:
 - Commands
 - Potion Effects
 - Title
-- BossBar
+- BossBar (1.9+)
 - ActionBar
 - Sound
 - Particle Effect
