@@ -1,4 +1,4 @@
-Breakdown of reward files. Please not in the actual reward file you can simply delete the lines of stuff you don't want, so just have the actual rewards you want (E.g. Just one line stating the money to give and that's it)
+Breakdown of reward files. Please note in the actual reward file you can simply delete the lines of stuff you don't want, so just have the actual rewards you want (E.g. Just one line stating the money to give and that's it)
 
 Requirements to give reward possibilities:
 - Permission
