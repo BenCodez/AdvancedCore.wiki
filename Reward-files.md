@@ -21,11 +21,15 @@ Possible Rewards/Effects that can be defined:
 - Sound
 - Particle Effect
 - Custom Message (or default message in Format.yml)
+- Broadcast
+- Firework
 
 Advanced:
 - Randomly pick a reward file to give on chance, Also option if chance is unlucky give fallback reward
 - Delay when to run reward file (useful for giving players permission, then removing x hours later)
 - Run reward file at specific time
+- Javascript: Give reward if expression is true or false
+- Choice Rewards: Let user pick reward file with /acore selectchoicereward (reward)
 
 See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleAdvanced.yml) for examples on the above! 
 
