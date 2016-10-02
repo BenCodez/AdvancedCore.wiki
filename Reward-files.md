@@ -27,6 +27,6 @@ Advanced:
 - Delay when to run reward file (useful for giving players permission, then removing x hours later)
 - Run reward file at specific time
 
-See [ExampleReward](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleReward.yml) for examples on the above! 
+See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleAdvanced.yml) for examples on the above! 
 
 [Examples](https://gist.github.com/Ben12345rocks/c913ba94878327c1a5bad69dd0c6de85)
