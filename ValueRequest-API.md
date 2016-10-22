@@ -1,4 +1,4 @@
-This API allows you to request a string from a user via either a specific method or a method of the user's choice.
+This API allows you to request a string from a user via either a specific method or a method of the user's choice. The user can change their method of choice via /advancedcore SetRequestMethod (RequestMethod).
 
 Example (Take from my user gui):
 
@@ -18,4 +18,4 @@ Example (Take from my user gui):
 		});
 	}
 
-Source code for it can be found [here](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/src/com/Ben12345rocks/AdvancedCore/Util/ValueRequest/ValueRequest.java).
+Source code for the value request for it can be found [here](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/src/com/Ben12345rocks/AdvancedCore/Util/ValueRequest/ValueRequest.java). There is also a javadoc for it.
