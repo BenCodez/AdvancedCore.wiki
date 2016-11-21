@@ -5,3 +5,4 @@
 [Reward File API](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-Files-API)  
 [User API](https://github.com/Ben12345rocks/AdvancedCore/wiki/User-API)  
 [Metrics API](https://github.com/Ben12345rocks/AdvancedCore/wiki/Metrics-API)  
+[Util Classes](https://github.com/Ben12345rocks/AdvancedCore/wiki/Util-Classes)  
