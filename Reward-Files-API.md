@@ -5,4 +5,4 @@ For AdvancedCore 1.7+.
 Giving your own reward file:  
     `RewardHandler.getInstance().giveReward(user, reward);`
 
-View the source of RewardHandler and the javadoc for more methods on giving the reward.
+View the javadoc [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
