@@ -1,9 +1,20 @@
-Want to add your plugin on metrics? Use the following:
+Want to add your plugin on metrics? Take a look at the following
+
+For MCStats:
 
 	try {
-		Metrics metrics = new Metrics(this);
+		MCStatsMetrics metrics = new MCStatsMetrics(this);
 		metrics.start();
-		plugin.debug("Loaded Metrics");
+	} catch (IOException e) {
+		plugin.getLogger().info("Can't submit metrics stats");
+	}
+
+"this" is the main class.
+
+For BStats:
+
+        try {
+		BStatsMetrics metrics = new BStatsMetrics(this);
 	} catch (IOException e) {
 		plugin.getLogger().info("Can't submit metrics stats");
 	}
