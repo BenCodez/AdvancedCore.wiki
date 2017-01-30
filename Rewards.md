@@ -21,4 +21,4 @@ Or directly defined the rewards, like so:
       # Anything that reward files can do can be done here
       # This auto converts into a reward file automatically and that is what the player gets
 
-For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
+For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files). API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
