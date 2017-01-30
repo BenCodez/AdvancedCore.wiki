@@ -1,24 +1,24 @@
-WIP page for reward system.
-
-Rewards are defined usually under the Rewards Section, like so:
+### Rewards are defined usually under the Rewards Section (Some cases it is different), like so:
 
     Rewards:
 
-You can either list rewards files, like so:
+### You can either list rewards files, like so:
 
     Rewards:
     - 'RewardFile1'
     - 'RewardFile2'
 
-Or have a reward file, like so:
+### Or have a reward file, like so:
   
     Rewards: 'RewardFile1'
 
-Or directly defined the rewards, like so:
+### Or directly defined the rewards (This only works outside of reward files currently), like so:
 
     Rewards:
       Money: 100
       # Anything that reward files can do can be done here
       # This auto converts into a reward file automatically and that is what the player gets
 
-For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files). API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
+### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
+
+###  API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
