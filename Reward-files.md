@@ -31,6 +31,6 @@ Advanced:
 - Javascript: Give reward if expression is true or false
 - Choice Rewards: Let user pick reward file with /acore selectchoicereward (reward)
 
-See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Rewards/ExampleAdvanced.yml) for examples on the above! 
+See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) for examples on the above! 
 
 [Examples](https://gist.github.com/Ben12345rocks/c913ba94878327c1a5bad69dd0c6de85)
