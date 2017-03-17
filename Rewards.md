@@ -12,12 +12,13 @@
   
     Rewards: 'RewardFile1'
 
-### Or directly defined the rewards (This only works outside of reward files currently), like so:
+### Or directly defined the rewards (Doesn't work everywhere in reward files currently), like so:
 
     Rewards:
       Money: 100
       # Anything that reward files can do can be done here
       # This auto converts into a reward file automatically and that is what the player gets
+      # Items, commands, etc...
 
 ### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
 
