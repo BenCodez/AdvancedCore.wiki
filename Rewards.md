@@ -22,4 +22,9 @@
 
 ### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
 
+### In newer versions you can have placeholders, couple of examples:
+    
+    %player% = Player name
+    %date% = Date of execution
+
 ###  API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
