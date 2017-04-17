@@ -39,7 +39,9 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 - Delay when to run reward file (useful for giving players permission, then removing x hours later)
 - Run reward file at specific time
 - Javascript: Give reward if expression is true or false
+- Javascripts: execute javascript
 - Choice Rewards: Let user pick reward file with /acore selectchoicereward (reward)
+- Javascript anywhere (in commands and such)
 
 #### Examples:
 See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) for examples on the above! 
