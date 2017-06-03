@@ -12,7 +12,7 @@
   
     Rewards: 'RewardFile1'
 
-### Or directly defined the rewards (Doesn't work everywhere in reward files currently), like so:
+### Or directly defined the rewards (Doesn't work everywhere in reward files currently, but is recommend, since its easier to set), like so:
 
     Rewards:
       Money: 100
