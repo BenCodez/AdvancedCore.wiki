@@ -16,9 +16,13 @@
 
     Rewards:
       Money: 100
+      Commands:
+        Console:
+        - 'say %player%'
       # Anything that reward files can do can be done here
       # This auto converts into a reward file automatically and that is what the player gets
-      # Items, commands, etc...
+      # Items, etc
+      # See ExampleBasic or ExamapleAdvanced
 
 ### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
 
