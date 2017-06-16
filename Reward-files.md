@@ -40,7 +40,7 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 - Run reward file at specific time
 - Javascript: Give reward if expression is true or false
 - Javascripts: execute javascript
-- Choice Rewards: Let user pick reward file with /acore selectchoicereward (reward)
+- Choice Rewards
 - Javascript anywhere (in commands and such)
 - Priority System
 
