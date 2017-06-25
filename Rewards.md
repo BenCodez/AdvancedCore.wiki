@@ -2,17 +2,7 @@
 
     Rewards:
 
-### You can either list rewards files, like so:
-
-    Rewards:
-    - 'RewardFile1'
-    - 'RewardFile2'
-
-### Or have a reward file, like so:
-  
-    Rewards: 'RewardFile1'
-
-### Or directly defined the rewards (Doesn't work everywhere in reward files currently, but is recommend, since its easier to set), like so:
+### Directly defined the rewards (Doesn't work everywhere in reward files currently, but is recommend, since its easier to set), like so:
 
     Rewards:
       Money: 100
@@ -23,6 +13,16 @@
       # This auto converts into a reward file automatically and that is what the player gets
       # Items, etc
       # See ExampleBasic or ExamapleAdvanced
+
+### Or you can either list rewards files, like so:
+
+    Rewards:
+    - 'RewardFile1'
+    - 'RewardFile2'
+
+### Or have a reward file, like so:
+  
+    Rewards: 'RewardFile1'
 
 ### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
 
