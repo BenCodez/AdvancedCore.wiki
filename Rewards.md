@@ -32,3 +32,21 @@
     %date% = Date of execution
 
 ###  API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
+
+### Two different examples doing the same thing:
+
+    Rewards:
+      Commands:
+        Console:
+        - 'command here'
+
+### Same as this:
+
+    Rewards:
+    - command
+
+(Reward folder)/command.yml:
+
+      Commands:
+        Console:
+        - 'command here'
