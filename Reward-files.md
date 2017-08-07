@@ -12,7 +12,7 @@ There is also things like Randomly pick a reward file, so when the reward file i
 The possibilities are endless! You can see a good breakdown of the possibilities below.
 
 ## Breakdown of Reward files
-Please note in the actual reward file you can simply delete the lines of stuff you don't want, so just have the actual rewards you want (E.g. Just one line stating the money to give and that's it)
+Please note in the actual reward file you can simply delete the lines of stuff you don't want, so just have the actual rewards you want (E.g. Just one line stating the money to give and that's it, no need to worry about other lines)
 
 #### Requirements to give reward possibilities:
 - Permission
