@@ -13,7 +13,7 @@
       # Items, etc
       # See ExampleBasic or ExamapleAdvanced
 
-### Or you can either list rewards files, like so:
+### Or you can either list rewards files (Files located in plugins/PLUGIN/Rewards), like so:
 
     Rewards:
     - 'RewardFile1'
