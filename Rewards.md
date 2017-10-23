@@ -1,3 +1,5 @@
+### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
+
 ### Rewards are defined usually under the Rewards Section (Some cases it is different), like so:
 
     Rewards:
@@ -22,8 +24,6 @@
 ### Or have a reward file, like so:
   
     Rewards: 'RewardFile1'
-
-### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
 
 ### In newer versions you can have placeholders, couple of examples:
     
