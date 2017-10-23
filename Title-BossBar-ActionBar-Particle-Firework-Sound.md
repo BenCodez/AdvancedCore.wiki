@@ -5,3 +5,5 @@ JavaDoc Links:
 [Sound](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/User.html#playSound-java.lang.String-float-float-)  
 [Effect](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/User.html#playParticleEffect-java.lang.String-int-int-int-)  
 [Firework](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Util/Effects/FireworkHandler.html)  
+
+Use user api to send effects to make it easier.
