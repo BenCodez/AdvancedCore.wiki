@@ -2,13 +2,12 @@
 
     Rewards:
 
-### Directly defined the rewards (Doesn't work everywhere in reward files currently, but is recommend, since its easier to set), like so:
+### Directly defined the rewards (Recommended, works in nearly every place, some exceptions in reward files, e.g. ChoiceRewards), like so:
 
     Rewards:
       Money: 100
       Commands:
-        Console:
-        - 'say %player%'
+      - 'say %player%'
       # Anything that reward files can do can be done here
       # This auto converts into a reward file automatically and that is what the player gets
       # Items, etc
@@ -30,6 +29,8 @@
     
     %player% = Player name
     %date% = Date of execution
+    %money% = Money player got (With random number support)
+    %exp% = Exp player got (With random number support)
 
 ###  API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardHandler.html).
 
@@ -37,8 +38,7 @@
 
     Rewards:
       Commands:
-        Console:
-        - 'command here'
+      - 'command here'
 
 ### Same as this:
 
@@ -48,5 +48,4 @@
 (Reward folder)/command.yml:
 
       Commands:
-        Console:
-        - 'command here'
+      - 'command here'
