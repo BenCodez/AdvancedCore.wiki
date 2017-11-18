@@ -1,5 +1,7 @@
 ### For everything that reward files can do can be seen [here](https://github.com/Ben12345rocks/AdvancedCore/wiki/Reward-files).
 
+You can only do one of the following:
+
 ### Rewards are defined usually under the Rewards Section (Some cases it is different), like so:
 
     Rewards:
