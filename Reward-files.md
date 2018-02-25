@@ -43,6 +43,7 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 - Choice Rewards
 - Javascript anywhere (in commands and such)
 - Priority System
+- Server to go to
 
 #### Examples:
 See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) for examples on the above! 
