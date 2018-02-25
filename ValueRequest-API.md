@@ -1,3 +1,5 @@
+Edit: Page slightly outdated
+
 This API allows you to request a string from a user via either a specific method or a method of the user's choice. The user can change their method of choice via /advancedcore SetRequestMethod (RequestMethod).
 
 Example (Take from my user gui):
