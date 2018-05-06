@@ -8,3 +8,4 @@
 [Util Classes](https://github.com/Ben12345rocks/AdvancedCore/wiki/Util-Classes)  
 [Player Effects](https://github.com/Ben12345rocks/AdvancedCore/wiki/Title-BossBar-ActionBar-Particle-Firework-Sound)  
 [Javascript-API](https://github.com/Ben12345rocks/AdvancedCore/wiki/Javascript-API)  
+[Json Messaging](https://github.com/Ben12345rocks/AdvancedCore/wiki/Json-Messaging)  
