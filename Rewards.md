@@ -17,6 +17,12 @@ You can only do one of the following:
       # Items, etc
       # See ExampleBasic or ExamapleAdvanced
 
+### Or just list commands, like so:
+#### / is required for it to execute commands
+
+    Rewards:
+    - /say %player%
+
 ### Or you can either list rewards files (Files located in plugins/PLUGIN/Rewards), like so:
 
     Rewards:
@@ -27,7 +33,9 @@ You can only do one of the following:
   
     Rewards: 'RewardFile1'
 
-### In newer versions you can have placeholders, couple of examples:
+## 
+
+### Placeholders:
     
     %player% = Player name
     %date% = Date of execution
