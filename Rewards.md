@@ -58,4 +58,4 @@ You can only do one of the following:
       Commands:
       - 'command here'
 
-###  API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Objects/RewardBuilder.html).
+###  API can be found [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Rewards/RewardBuilder.html).
