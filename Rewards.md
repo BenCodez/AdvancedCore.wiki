@@ -6,7 +6,7 @@ You can only do one of the following:
 
     Rewards:
 
-### Directly defined the rewards (Recommended, works in nearly every place, some exceptions in reward files, e.g. ChoiceRewards), like so:
+### Directly defined the rewards (Recommended), like so:
 
     Rewards:
       Money: 100
