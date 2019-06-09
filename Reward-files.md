@@ -19,6 +19,8 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 - World
 - Chance
 - Online/Offline
+- Javascript
+- VaultGroup
 
 #### Possible Rewards/Effects that can be defined:
 - Items (with random item amounts possible)
