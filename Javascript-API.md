@@ -5,6 +5,7 @@
 ### Examples (From VotingPlugin):  
 
     'User.getAllTimeTotal()'
+    '&eVote progress: &8[[Javascript=StringParser.getProgressBar(User.getDailyTotal(),VotingPluginHooks.getMainClass().getVoteSites().size(),40,"|","&e","&7")]&8]'
 
 ### Using javascrips in strings:  
 
