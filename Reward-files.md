@@ -18,9 +18,12 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 - Permission
 - World
 - Chance
-- Online/Offline
-- Javascript
+- Online/Offline (Reward type)
+- Javascript (true return)
 - VaultGroup
+- RewardExpiration (Reward has to be claimed within a certain amount of time)
+- Server
+- LocationDistance (Be within a certain distance of a location)
 
 #### Possible Rewards/Effects that can be defined:
 - Items (with random item amounts possible)
@@ -45,9 +48,10 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 - Choice Rewards
 - Javascript anywhere (in commands and such)
 - Priority System
-- Server to go to
+- SpecialChance
+- Repeat Rewards
 
 #### Examples:
-See [ExampleBasic](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) for examples on the above! 
+See [ExampleBasic](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) for examples on the above! 
 
-[Examples](https://gist.github.com/Ben12345rocks/c913ba94878327c1a5bad69dd0c6de85)
+[Examples](https://gist.github.com/BenCodez/c913ba94878327c1a5bad69dd0c6de85)
