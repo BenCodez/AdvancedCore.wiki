@@ -1,4 +1,4 @@
-## How rewards work
+## How rewards work - In a more technical sense
 Reward files are located in a folder called Rewards in the plugins folder. They are rather simple to use, but allow endless possibilities. 
 
 Basically, you put what kind of rewards you want in them (Like money, commands, items, and more). After that the reward file is complete and can be used where ever it needs to be. When using it you list the file name without the ".yml". 
