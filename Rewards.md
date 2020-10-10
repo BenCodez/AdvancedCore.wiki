@@ -2,11 +2,11 @@
 
 You can only do one of the following:
 
-### Rewards are defined usually under the Rewards Section (Some cases it is different), like so:
+### Rewards are defined usually under the Rewards Section (Some cases it is different)::
 
     Rewards:
 
-### Directly defined the rewards (Recommended), like so:
+### Directly defined rewards (Recommended):
 
     Rewards:
       Money: 100
@@ -18,7 +18,7 @@ You can only do one of the following:
       # See ExampleBasic or ExamapleAdvanced
 
 ### Or just list commands, like so:
-#### / is required for it to execute commands
+#### / is required for it to execute commands in this case only
 
     Rewards:
     - /say %player%
@@ -48,7 +48,7 @@ You can only do one of the following:
       Commands:
       - 'command here'
 
-### Same as this (Reward listed):
+### Same as this (Reward listed, with reward file below):
 
     Rewards:
     - command
@@ -58,4 +58,4 @@ You can only do one of the following:
       Commands:
       - 'command here'
 
-###  API can be found [here](https://bencodez.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Rewards/RewardBuilder.html).
+###  API can be found [here](https://bencodez.github.io/AdvancedCore/com/BenCodez/AdvancedCore/Rewards/RewardBuilder.html).
