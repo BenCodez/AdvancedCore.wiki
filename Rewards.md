@@ -2,7 +2,7 @@
 
 You can only do one of the following:
 
-### Rewards are defined usually under the Rewards Section (Some cases it is different)::
+### Rewards are defined usually under the Rewards Section (Some cases it is different, i.e. FirstVote, EverySiteReward, etc):
 
     Rewards:
 
