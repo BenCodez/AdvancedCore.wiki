@@ -2,7 +2,7 @@
 
 You can only do one of the following:
 
-### Rewards are defined usually under the Rewards Section (Some cases it is different, i.e. FirstVote, EverySiteReward, etc):
+### Rewards are defined usually under the Rewards Section:
 
     Rewards:
 
@@ -42,18 +42,20 @@ You can only do one of the following:
     %money% = Money player got (With random number support)
     %exp% = Exp player got (With random number support)
 
-### Two different examples doing the same thing (Directly defined):
+## Two different examples of doing the same reward
+
+### Directly defined:    
 
     Rewards:
       Commands:
       - 'command here'
 
-### Same as this (Reward listed, with reward file below):
+### Using reward files
 
     Rewards:
     - command
 
-(Reward folder)/command.yml:
+#### (Plugin)/Rewards/command.yml:
 
       Commands:
       - 'command here'
