@@ -38,7 +38,6 @@ You can only do one of the following:
 ### Placeholders:
     
     %player% = Player name
-    %date% = Date of execution
     %money% = Money player got (With random number support)
     %exp% = Exp player got (With random number support)
 
