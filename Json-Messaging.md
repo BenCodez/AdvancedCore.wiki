@@ -1,7 +1,7 @@
 [Text="Text here",JSONTYPE="test"]
 
 JsonTypes:
-- Hover
+- hover
 - command
 - suggest_command
 - url
