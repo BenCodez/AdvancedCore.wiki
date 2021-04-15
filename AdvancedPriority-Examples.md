@@ -4,10 +4,18 @@ Permission example, gives first reward based on permission, useful for giving ce
 
     Rewards:
       AdvancedPriority:
-        RewardD1:
+        # Sub reward, can have more than 1
+        Reward1:
           RequirePermission: true
           Permission: 'permhere'
-          Money: 1000
+          Commands:
+          - say Reward1
+        Reward2:
+          RequirePermission: true
+          Permission: 'permhere2'
+          Commands:
+          - say Reward2
+      
         RewardNormal:
           Money: 100
 
@@ -15,8 +23,14 @@ Chance example:
 
     Rewards:
       AdvancedPriority:
-        RewardD1:
+        # Sub reward, can have more than 1
+        Reward1:
           Chance: 60
-          Money: 1000
+          Commands:
+          - say Reward1
+        Reward2:
+          Chance: 30
+          Commands:
+          - say Reward2
         RewardNormal:
           Money: 100
