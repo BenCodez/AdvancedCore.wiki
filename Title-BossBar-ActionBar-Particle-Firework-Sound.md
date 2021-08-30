@@ -1,9 +1,9 @@
 JavaDoc Links:  
-[ActionBar](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/UserManager/User.html#sendActionBar-java.lang.String-int-)  
-[BossBar](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/UserManager/User.html#sendBossBar-java.lang.String-java.lang.String-java.lang.String-double-int-)  
-[Title](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/UserManager/User.html#sendTitle-java.lang.String-java.lang.String-int-int-int-)  
-[Sound](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/UserManager/User.html#playSound-java.lang.String-float-float-)  
-[Effect](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/UserManager/User.html#playParticleEffect-java.lang.String-int-int-int-)  
-[Firework](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Util/Effects/FireworkHandler.html)  
+[ActionBar](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/AdvancedCoreUser.html#sendActionBar-java.lang.String-int-)  
+[BossBar](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/AdvancedCoreUser.html#sendBossBar-java.lang.String-java.lang.String-java.lang.String-double-int-)  
+[Title](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/AdvancedCoreUser.html#sendTitle-java.lang.String-java.lang.String-int-int-int-)  
+[Sound](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/AdvancedCoreUser.html#playSound-java.lang.String-float-float-)  
+[Effect](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/AdvancedCoreUser.html#playParticleEffect-java.lang.String-int-int-int-)  
+[Firework](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/misc/effects/FireworkHandler.html)  
 
 Use user api to send effects to make it easier.
