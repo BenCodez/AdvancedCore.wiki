@@ -6,5 +6,5 @@ You can extend the class of User and UserManager to make your handle for users. 
 You can use name, uuid, offlineplayer.
 
 Javadocs:  
-[User](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/User.html)  
+[User](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/AdvancedCoreUser.html)  
 [UserManager](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/user/UserManager.html)  
