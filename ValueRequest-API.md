@@ -20,4 +20,4 @@ Example (Take from my user gui):
 		});
 	}
 
-Source code for the value request for it can be found [here](https://github.com/Ben12345rocks/AdvancedCore/blob/master/AdvancedCore/src/com/Ben12345rocks/AdvancedCore/Util/ValueRequest/ValueRequest.java) and javadoc [here](https://ben12345rocks.github.io/AdvancedCore/com/Ben12345rocks/AdvancedCore/Util/ValueRequest/ValueRequest.html).
+Source code for the value request for it can be found [here](https://github.com/BenCodez/AdvancedCore/tree/master/AdvancedCore/src/com/bencodez/advancedcore/api/valuerequest) and javadoc [here](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/valuerequest/ValueRequest.html).
