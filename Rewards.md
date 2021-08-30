@@ -59,4 +59,4 @@ You can only do one of the following:
       Commands:
       - 'command here'
 
-###  API can be found [here](https://bencodez.github.io/AdvancedCore/com/benCodez/advancedcore/api/rewards/RewardBuilder.html).
+###  API can be found [here](https://bencodez.github.io/AdvancedCore/com/bencodez/advancedcore/api/rewards/RewardBuilder.html).
