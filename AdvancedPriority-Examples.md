@@ -1,4 +1,4 @@
-### AdvancedPriority goes through each sub reward and finds the first one it can execute, works with all requirements, including chances
+### AdvancedPriority goes through each sub reward and finds the first one it can execute, works with all requirements, including chances (Go in order of rarest chance rewards first, and most likey rewards last)
 
 Permission example, gives first reward based on permission, useful for giving certain ranks different rewards
 
@@ -19,7 +19,7 @@ Permission example, gives first reward based on permission, useful for giving ce
         RewardNormal:
           Money: 100
 
-Chance example:
+Chance examples:
 
     Rewards:
       AdvancedPriority:
@@ -34,3 +34,22 @@ Chance example:
           - say Reward2
         RewardNormal:
           Money: 100
+#
+    AdvancedPriority:
+      Reward1:
+        Items:
+          Item1:
+            Material: DIAMOND
+            Amount: 1
+        Chance: 5
+      Reward2:
+        Items:
+          Item1:
+            Material: IRON_INGOT
+            Amount: 10
+        Chance: 50
+      Fallback:
+        Items:
+          Item1:
+            Material: DIRT
+            Amount: 64
