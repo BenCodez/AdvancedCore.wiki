@@ -53,5 +53,3 @@ Please note in the actual reward file you can simply delete the lines of stuff y
 
 #### Examples:
 See [ExampleBasic](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleBasic.yml) or [ExampleAdvanced](https://github.com/BenCodez/AdvancedCore/blob/master/AdvancedCore/Resources/Rewards/ExampleAdvanced.yml) for examples on the above! 
-
-[Examples](https://gist.github.com/BenCodez/c913ba94878327c1a5bad69dd0c6de85)
