@@ -53,3 +53,29 @@ Chance examples:
           Item1:
             Material: DIRT
             Amount: 64
+#
+
+    AdvancedPriority:
+      Rarest:
+        Chance: 1
+        Items:
+          item:
+            Material: DIAMOND
+            Amount: 5
+        Messages:
+          Player: 'You got rare item'
+      SecondRarest:
+        Chance: 5
+        Items:
+          item:
+            Material: DIAMOND
+            Amount: 1
+        Messages:
+          Player: 'You got second rare item'
+      Fallback:
+        Items:
+          item:
+            Material: DIRT
+            Amount: 1
+        Messages:
+          Player: 'you got normal item'
